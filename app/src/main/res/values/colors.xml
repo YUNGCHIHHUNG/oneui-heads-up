@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="oneui_oled_black">#000000</color>
+    <color name="oneui_card_surface">#17171A</color>
+    <color name="oneui_card_stroke">#26262C</color>
+    <color name="oneui_blue">#3E91FF</color>
+    <color name="oneui_text_primary">#F5F5F7</color>
+    <color name="oneui_text_secondary">#9A9AA3</color>
+    <color name="oneui_danger">#FF5A5F</color>
+</resources>
